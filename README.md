@@ -1,5 +1,5 @@
 <p align="center">
-  rmking my readme, check these links in the meantime.<br><br>
+ check these links .<br><br>
   <a href="https://olisekitty.straw.page/"><u>strawpage</u></a> &nbsp;
   <a href="https://discord.com/users/790158854188302346"><u>discord</u></a> &nbsp;
   <a href="https://guns.lol/olisekittyy"><u>gunslol</u></a> &nbsp;
@@ -16,8 +16,9 @@
   <img src="https://github.com/olisekitty/dump/blob/main/harry%20and%20olise.jpg?raw=true" width="450">
 </p>
 
-<!--
 
+
+<!--
 
 
 
