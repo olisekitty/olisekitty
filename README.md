@@ -27,6 +27,7 @@
 
 <details>
   <summary>Pony Town</summary>
+ 
   ✦ Feel free to c*h <3 IDM at all! Especially when u have the same interest as me 👀👀
    
 
@@ -34,7 +35,7 @@
 
   ✦ Ask for green names first , I don't accept randoms.
   
-  ✦ Don't talk NSFW in safe server!!! I don't feel comfortable, there's minors.
+  ✦ Don't talk NSFW in safe server!!! I don't feel comfortable and there are minors.
 
 </details>
 
