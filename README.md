@@ -14,9 +14,31 @@
 </p>
 <p align="center">
   <img src="https://github.com/olisekitty/dump/blob/main/harry%20and%20olise.jpg?raw=true" width="450">
-</p>
+</p
+
+<p align="center">
+  <img width="1000" height="50" alt="image" src="https://github.com/user-attachments/assets/b0bce178-16a4-440b-a4f7-97160a529a55" />
+</p
 
 
+![Olise](https://img.shields.io/badge/olise-lover-F5E6CC?style=flat)
+
+<div align="center">
+
+<details>
+  <summary>Pony Town</summary>
+  ✦ Feel free to c*h <3 IDM at all! Especially when u have the same interest as me 👀👀
+   
+
+  ✦ If I'm not replying, it's either I'm off-tab , playing games or busy. So please W2I!
+
+  ✦ Ask for green names first , I don't accept randoms.
+  
+  ✦ Don't talk NSFW in safe server!!! I don't feel comfortable, there's minors.
+
+</details>
+
+</div>
 
 <!--
 
