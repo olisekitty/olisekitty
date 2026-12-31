@@ -28,16 +28,29 @@
 <details>
   <summary>Pony Town</summary>
  
-  ✦ Feel free to c*h <3 IDM at all! Especially when u have the same interest as me 👀👀
+  ✦ Feel free to c*h or int <3 IDM at all! Especially when u have the same interest as me 👀👀
    
 
   ✦ If I'm not replying, it's either I'm off-tab , playing games or busy. So please W2I!
 
   ✦ Ask for green names first , I don't accept randoms.
   
-  ✦ Don't talk NSFW in safe server!!! I don't feel comfortable and there are minors.
+  ✦ Don't talk 𝙉𝙎𝙁𝙒 things in safe server!!! I don't feel comfortable and there are minors.
 
 </details>
+
+<details>
+  <summary>CAUTION</summary>
+ 
+  ✦ 𝘾𝙃𝙀𝘾𝙆 𝘿𝙉𝙄 𝙇𝙄𝙎𝙏 𝙊𝙉 𝙈𝙔 𝙎𝙏𝙍𝘼𝙒𝙋𝘼𝙂𝙀
+   
+  ✦ 𝙐𝙉𝘿𝙀𝙍 14 𝙔'𝙊 𝙄𝙒𝙀𝘾
+
+  ✦ I have anger issues and easily triggered when I had a rough day at work or college
+
+  ✦ I might be overwhelmed or triggered, but C*H and greetings are encouraged
+  
+  ✦ 𝘿𝙊𝙉'𝙏 𝘽𝙀 𝘼𝙉𝙉𝙊𝙔𝙄𝙉𝙂 !
 
 </div>
 
