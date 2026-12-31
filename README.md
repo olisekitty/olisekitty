@@ -1,10 +1,3 @@
-<p align="center">
- check these links .<br><br>
-  <a href="https://olisekitty.straw.page/"><u>strawpage</u></a> &nbsp;
-  <a href="https://discord.com/users/790158854188302346"><u>discord</u></a> &nbsp;
-  <a href="https://guns.lol/olisekittyy"><u>gunslol</u></a> &nbsp;
-  <a href="https://olisekitty.carrd.co/"><u>carrd</u></a> &nbsp;
-  <a href="https://olisekitty.atabook.org/"><u>atabook</u></a>
 
 
 <p align="center">
@@ -53,6 +46,15 @@
   ✦ 𝘿𝙊𝙉'𝙏 𝘽𝙀 𝘼𝙉𝙉𝙊𝙔𝙄𝙉𝙂 !
 
 </div>
+
+
+<p align="center">
+ check these links .<br><br>
+  <a href="https://olisekitty.straw.page/"><u>strawpage</u></a> &nbsp;
+  <a href="https://discord.com/users/790158854188302346"><u>discord</u></a> &nbsp;
+  <a href="https://guns.lol/olisekittyy"><u>gunslol</u></a> &nbsp;
+  <a href="https://olisekitty.carrd.co/"><u>carrd</u></a> &nbsp;
+  <a href="https://olisekitty.atabook.org/"><u>atabook</u></a>
 
 <!--
 
